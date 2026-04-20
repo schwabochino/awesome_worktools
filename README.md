@@ -73,7 +73,8 @@ Eine kuratierte Liste nützlicher Tools für den modernen Arbeitsalltag – spez
 - [Jitsi Meet](https://meet.jit.si) – Open-Source-Videokonferenzen ohne Anmeldung  
 - [Microsoft Teams](https://www.microsoft.com/de-de/microsoft-teams) – Plattform für Team-Kommunikation  
 - [Slack](https://slack.com) – Teamkommunikation mit Integrationen  
-- [Zoom](https://zoom.us) – Videokonferenzen und Webinare  
+- [Zoom](https://zoom.us) – Videokonferenzen und Webinare
+- SAN Softwares - Cloud-based call center and business communication solution - https://sansoftwares.com
 
 ## OSINT
 
