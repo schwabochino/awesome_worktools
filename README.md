@@ -42,6 +42,7 @@ Eine kuratierte Liste nützlicher Tools für den modernen Arbeitsalltag – spez
 ## AI-Tools
 
 
+- [Agent QA](https://github.com/vostride/agent-qa) – CLI- und MCP-Tool für natürlichsprachige Web- und Mobile-Regressionstests mit Ausführungsgedächtnis und Anpassung an UI-Änderungen; Source-available unter FSL-1.1-ALv2, jede Version wechselt nach zwei Jahren zu Apache-2.0
 - [Audipy](https://www.semitax.de/audipy) - Realtime Audit. With AI
 - [Cursor](https://www.cursor.com/) – AI IDE - AI schreibt funktionierende Codes, Programme, Webseiten mit CLaude, openAI usw
 - [ElevenLabs](https://elevenlabs.io/de) – Text-zu-Sprache-Tool für realistische Stimmen  
